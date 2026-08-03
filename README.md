@@ -1,10 +1,14 @@
-# PowerDesigner Windows Setup Notes
+# Powerdesigner Windows Setup Notes
+
+<p align="center">
+  <a href="https://sap-powerdesigner-setup.kolmods.com/">
+    <img src="https://img.shields.io/badge/Download-Powerdesigner-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Powerdesigner">
+  </a>
+</p>
 
 ## Download & Install
 
-> **Download:** [**Get PowerDesigner for Windows →**](https://powerdesigner.kolmods.com/)
->
-> Setup notes for **PowerDesigner** on Windows 10/11 (64-bit). Run the installer as Administrator.
+> Setup notes for **Powerdesigner** on Windows 10/11 (64-bit). Run the installer as Administrator.
 
 ### Quick steps
 
@@ -12,15 +16,15 @@
 2. Save the file to a local folder you can find later
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
-5. Restart if the installer asks — then launch **PowerDesigner** from the Start menu
+5. Restart if the installer asks — then launch **Powerdesigner** from the Start menu
 
 ## What you can use it for
 
-- Core PowerDesigner features on Windows desktop
-- Install and configure PowerDesigner for daily use
-- Import, edit, and export with PowerDesigner tools
-- Tune settings and profiles inside PowerDesigner
-- Integrate PowerDesigner into your existing workflow
+- Core Powerdesigner features on Windows desktop
+- Install and configure Powerdesigner for daily use
+- Import, edit, and export with Powerdesigner tools
+- Tune settings and profiles inside Powerdesigner
+- Integrate Powerdesigner into your existing workflow
 
 ## License
 
